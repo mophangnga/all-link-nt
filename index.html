@@ -968,36 +968,36 @@
 
 <!-- Top Navigation -->
 <header class="top-nav">
-  <div class="logo">
+  <a class="logo" href="#top" style="text-decoration:none">
     <div class="logo-mark">NT</div>
     <div class="logo-text">
-      <span class="logo-title">Nationnal telecom </span>
+      <span class="logo-title">National Telecom</span>
       <span class="logo-sub">Intranet Hub</span>
     </div>
-  </div>
+  </a>
 
   <nav class="nav-menu" aria-label="เมนูหลัก">
-    <a href="#">หน้าแรก</a>
-    <a href="#">หมวดหมู่</a>
-    <a href="#">บุคลากร</a>
-    <a href="#">ประกาศ</a>
-    <a href="#">ติดต่อ</a>
+    <a href="#top">หน้าแรก</a>
+    <a href="#categories">หมวดหมู่</a>
+    <a href="#links" data-filter="hr">บุคลากร</a>
+    <a href="#links" data-filter="all">ระบบทั้งหมด</a>
+    <a href="#contact">ติดต่อ</a>
   </nav>
 
   <div class="nav-actions">
-    <button class="icon-btn" aria-label="การแจ้งเตือน">
+    <button class="icon-btn" id="btnNotify" aria-label="การแจ้งเตือน">
       <i class="fas fa-bell"></i>
       <span class="badge-dot"></span>
     </button>
-    <button class="icon-btn" aria-label="ตั้งค่า">
+    <button class="icon-btn" id="btnSettings" aria-label="ตั้งค่า">
       <i class="fas fa-gear"></i>
     </button>
-    <div class="avatar" title="บัญชีผู้ใช้">ก.</div>
+    <div class="avatar" id="btnAvatar" title="บัญชีผู้ใช้" role="button" tabindex="0">ก.</div>
   </div>
 </header>
 
 <!-- Hero -->
-<section class="hero">
+<section class="hero" id="top">
   <div class="hero-badge">
     <span class="pulse"></span>
     <span>ระบบปฏิบัติการออนไลน์ พร้อมใช้งาน 24 ชั่วโมง</span>
@@ -1019,14 +1019,14 @@
   <div class="stat-item">
     <div class="stat-icon"><i class="fas fa-link"></i></div>
     <div>
-      <div class="stat-value">20</div>
+      <div class="stat-value" id="statLinks">0</div>
       <div class="stat-label">ลิงก์ทั้งหมด</div>
     </div>
   </div>
   <div class="stat-item">
     <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
     <div>
-      <div class="stat-value">5</div>
+      <div class="stat-value" id="statCats">0</div>
       <div class="stat-label">หมวดหมู่</div>
     </div>
   </div>
@@ -1047,7 +1047,7 @@
 </section>
 
 <!-- Category Filter -->
-<nav class="category-nav" aria-label="ตัวกรองหมวดหมู่">
+<nav class="category-nav" id="categories" aria-label="ตัวกรองหมวดหมู่" style="scroll-margin-top:90px">
   <button class="category-pill active" data-category="all">
     <i class="fas fa-grip"></i> ทั้งหมด <span class="count">20</span>
   </button>
@@ -1069,12 +1069,12 @@
 </nav>
 
 <!-- Section Header -->
-<div class="section-header">
+<div class="section-header" id="links" style="scroll-margin-top:90px">
   <div class="section-title">
     <span class="line"></span>
     <span>ระบบและบริการทั้งหมด</span>
   </div>
-  <div class="result-count">แสดง <strong id="resultCount">20</strong> รายการ</div>
+  <div class="result-count">แสดง <strong id="resultCount">0</strong> รายการ</div>
 </div>
 
 <!-- Cards Grid -->
@@ -1083,7 +1083,7 @@
 </main>
 
 <!-- Footer -->
-<footer>
+<footer id="contact">
   <div class="footer-content">
     <div class="footer-top">
       <div class="footer-brand">
@@ -1092,33 +1092,33 @@
       </div>
       <div class="footer-col">
         <h4>บริการ</h4>
-        <a href="#">ระบบงานบุคคล</a>
-        <a href="#">ระบบการเงิน</a>
-        <a href="#">ระบบเอกสาร</a>
-        <a href="#">ฝ่ายไอที</a>
+        <a href="#links" data-filter="hr">ระบบงานบุคคล</a>
+        <a href="#links" data-filter="finance">ระบบการเงิน</a>
+        <a href="#links" data-filter="it">ระบบเอกสาร</a>
+        <a href="#links" data-filter="ops">งานปฏิบัติการ</a>
       </div>
       <div class="footer-col">
         <h4>ช่วยเหลือ</h4>
-        <a href="#">คู่มือการใช้งาน</a>
-        <a href="#">คำถามที่พบบ่อย</a>
-        <a href="#">ติดต่อฝ่ายไอที</a>
-        <a href="#">รายงานปัญหา</a>
+        <a href="#" data-soon="1">คู่มือการใช้งาน</a>
+        <a href="#" data-soon="1">คำถามที่พบบ่อย</a>
+        <a href="#" data-soon="1">ติดต่อฝ่ายไอที</a>
+        <a href="#" data-soon="1">รายงานปัญหา</a>
       </div>
       <div class="footer-col">
         <h4>เกี่ยวกับ</h4>
-        <a href="#">เกี่ยวกับเรา</a>
-        <a href="#">นโยบายความเป็นส่วนตัว</a>
-        <a href="#">ข้อกำหนดการใช้งาน</a>
-        <a href="#">ประกาศองค์กร</a>
+        <a href="#" data-soon="1">เกี่ยวกับเรา</a>
+        <a href="#" data-soon="1">นโยบายความเป็นส่วนตัว</a>
+        <a href="#" data-soon="1">ข้อกำหนดการใช้งาน</a>
+        <a href="#" data-soon="1">ประกาศองค์กร</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 บริษัท โทรคมนาคมแห่งชาติ จำกัด (มหาชน) สงวนลิขสิทธิ์ทุกประการ</p>
+      <p>© <span id="year">2026</span> บริษัท โทรคมนาคมแห่งชาติ จำกัด (มหาชน) สงวนลิขสิทธิ์ทุกประการ</p>
       <div class="footer-social">
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" aria-label="LINE"><i class="fab fa-line"></i></a>
-        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="#" data-soon="1" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" data-soon="1" aria-label="LINE"><i class="fab fa-line"></i></a>
+        <a href="#" data-soon="1" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" data-soon="1" aria-label="Email"><i class="fas fa-envelope"></i></a>
       </div>
     </div>
   </div>
@@ -1134,162 +1134,82 @@
 </div>
 
 <script>
-  // ข้อมูลลิงก์ทั้ง 20 รายการ
+  // ===== ข้อมูลลิงก์ (แก้ไข/เพิ่มได้ที่นี่ — ตัวเลขสถิติและหมวดหมู่จะนับให้อัตโนมัติ) =====
+  // category ที่ใช้ได้: hr, it, finance, ops, other
+  const CAT_LABELS = { hr: 'งานบุคคล', it: 'เทคโนโลยี', finance: 'การเงิน', ops: 'ปฏิบัติการ', other: 'อื่นๆ' };
+
   const links = [
     {
-      title: 'ระบบอกกเลขหนังสือในองค์กร',
-      desc: 'ระบบออกเลขหนังสือหรับการสื่อสารภายในองค์กร รับ-ส่งเอกสารและงานอย่างเป็นทางการ',
-      icon: 'fa-envelope',
-      category: 'it', catLabel: 'เทคโนโลยี',
+      title: 'ระบบออกเลขหนังสือในองค์กร',
+      desc: 'ระบบออกเลขหนังสือสำหรับการสื่อสารภายในองค์กร รับ-ส่งเอกสารและงานอย่างเป็นทางการ',
+      icon: 'fa-envelope-open-text',
+      category: 'it',
       url: 'https://mophangnga.github.io/nt-information/'
     },
     {
       title: 'ระบบบันทึกข้อมูลถังดับเพลิง',
-      desc: 'จัดการข้อมูลถังดับเพลิงnt phuket',
-      icon: 'fa-users',
-      category: 'hr', catLabel: 'เทคโนโลยี',
+      desc: 'จัดการและบันทึกข้อมูลถังดับเพลิง NT ภูเก็ต',
+      icon: 'fa-fire-extinguisher',
+      category: 'ops',
       url: 'https://script.google.com/macros/s/AKfycbzFBZtfdVtKeKOXuPwM5OX9_dUMpZxT-CTPoSu5GYwGgNasbJxjPe-rGN_Vyt0D4cOY7g/exec'
     },
     {
-      title: 'ระบบการใช้รถ nt',
-      desc: 'บันทึกการใช้งานรถยนต์ภายในองค์กร nt',
-      icon: 'fa-calendar-xmark',
-      category: 'hr', catLabel: 'เทคโนโลยี',
+      title: 'ระบบการใช้รถ NT',
+      desc: 'บันทึกการใช้งานรถยนต์ภายในองค์กร NT',
+      icon: 'fa-car',
+      category: 'ops',
       url: 'https://script.google.com/macros/s/AKfycbzDY3EGQAwKAQD8RQHlXsGaEeSh4EC0TrJZcmisBjK7iG4KfdAyj5-TkMDwiECSjRlj1Q/exec'
     },
     {
-      title: 'ระบบPM-Site nt',
-      desc: 'บันทึกข้อมูลเมื่อเข้าตรวจสอบไซด์ต่าง',
-      icon: 'fa-file-lines',
-      category: 'ops', catLabel: 'ปฏิบัติการ',
+      title: 'ระบบ PM-Site NT',
+      desc: 'บันทึกข้อมูลเมื่อเข้าตรวจสอบไซต์ต่าง ๆ',
+      icon: 'fa-tower-cell',
+      category: 'ops',
       url: 'https://script.google.com/macros/s/AKfycbzUAg2gR8dm8QyblbjoagfwCH4ucOFPITpbWqsfyqWm94X-2FRn0JA6m03QVP2OHbQPZg/exec'
     },
     {
-      title: 'ระบบบันทึกข้อมูลแแบตเตอรี่',
-      desc: 'ระบบจัดเก็บข้อมูลเเบตเตอรี่ภายในองค์กร',
-      icon: 'fa-door-open',
-      category: 'ops', catLabel: 'ปฏิบัติการ',
+      title: 'ระบบบันทึกข้อมูลแบตเตอรี่',
+      desc: 'ระบบจัดเก็บข้อมูลแบตเตอรี่ภายในองค์กร',
+      icon: 'fa-car-battery',
+      category: 'ops',
       url: 'https://script.google.com/macros/s/AKfycbyXVFYynGe3wRMofQKL7eIdLjIUCZoOoWu8tp1LwB_fH76h1YYOCcC9Rs7Rqbr0qhUd/exec'
     },
     {
       title: 'ระบบออกบิล UNTER',
-      desc: 'แหล่งเรียนรู้ออนไลน์สำหรับพนักงาน หลักสูตรอบรมและการพัฒนาทักษะ',
-      icon: 'fa-graduation-cap',
-      category: 'hr', catLabel: 'งานบุคคล',
+      desc: 'ระบบออกบิลและใบแจ้งหนี้ UNTER',
+      icon: 'fa-file-invoice-dollar',
+      category: 'finance',
       url: 'https://script.google.com/macros/s/AKfycbypAe7aIc-Wb86DU7GDelOb_4nQsTY2GD0YyJnVMubhjG0SnhgeKt_0_jzRa8wdUfAd/exec'
-      {
+    },
+    {
       title: 'Time sheet OS',
       desc: 'ช่วยให้การลงชื่อทำงานเป็นเรื่องง่าย',
-      icon: 'fa-headset',
-      category: 'it', catLabel: 'เทคโนโลยี',
+      icon: 'fa-user-clock',
+      category: 'hr',
       url: 'https://141.140.58.14/timesheet/index.html'
     },
-      {
-      title: 'Time sheet PAO อบจ.ภูเก็ต',
-      desc: 'ระบบลงชื่อ อบจ.ภูเก็ต,
-      icon: 'fa-money-check-dollar',
-      category: 'finance', catLabel: 'การเงิน',
-      url: 'https://141.140.58.14/phuketpao/'
-    },
     {
       title: 'Time sheet PAO อบจ.ภูเก็ต',
-      desc: 'ระบบลงชื่อ อบจ.ภูเก็ต,
-      icon: 'fa-money-check-dollar',
-      category: 'finance', catLabel: 'การเงิน',
+      desc: 'ระบบลงชื่อทำงาน อบจ.ภูเก็ต',
+      icon: 'fa-clipboard-user',
+      category: 'hr',
       url: 'https://141.140.58.14/phuketpao/'
-    },
-    {
-      title: 'ระบบออกบิล UNTER',
-      desc: 'แหล่งเรียนรู้ออนไลน์สำหรับพนักงาน หลักสูตรอบรมและการพัฒนาทักษะ',
-      icon: 'fa-graduation-cap',
-      category: 'hr', catLabel: 'งานบุคคล',
-      url: 'https://script.google.com/macros/s/AKfycbypAe7aIc-Wb86DU7GDelOb_4nQsTY2GD0YyJnVMubhjG0SnhgeKt_0_jzRa8wdUfAd/exec'
-    },
-    {
-      title: 'ระบบ KPI & OKR',
-      desc: 'กำหนดและติดตามตัวชี้วัดผลงาน เป้าหมายรายบุคคลและทีมงานตลอดทั้งปี',
-      icon: 'fa-chart-line',
-      category: 'hr', catLabel: 'งานบุคคล',
-      url: 'https://kpi.nt.co.th'
-    },
-    {
-      title: 'ยืม-คืนอุปกรณ์',
-      desc: 'ระบบยืม-คืนอุปกรณ์ไอทีและอุปกรณ์สำนักงาน พร้อมติดตามสถานะการยืม',
-      icon: 'fa-laptop',
-      category: 'it', catLabel: 'เทคโนโลยี',
-      url: 'https://asset.nt.co.th'
-    },
-    {
-      title: 'ระบบเบิกค่าใช้จ่าย',
-      desc: 'ยื่นเรื่องเบิกค่าใช้จ่าย เบิกเงินสดย่อย และเคลมค่าใช้จ่ายในการปฏิบัติงาน',
-      icon: 'fa-receipt',
-      category: 'finance', catLabel: 'การเงิน',
-      url: 'https://claim.nt.co.th'
-    },
-    {
-      title: 'ประกาศองค์กร',
-      desc: 'ข่าวสารและประกาศจากฝ่ายบริหาร กิจกรรมองค์กร และข้อมูลที่เกี่ยวข้อง',
-      icon: 'fa-bullhorn',
-      category: 'other', catLabel: 'อื่นๆ',
-      url: 'https://news.nt.co.th'
-    },
-    {
-      title: 'สมุดโทรศัพท์องค์กร',
-      desc: 'ค้นหาข้อมูลผู้ติดต่อ เบอร์โทรภายใน และอีเมลพนักงานทั่วองค์กร',
-      icon: 'fa-address-book',
-      category: 'other', catLabel: 'อื่นๆ',
-      url: 'https://directory.nt.co.th'
-    },
-    {
-      title: 'คลังความรู้ (KM)',
-      desc: 'คลังความรู้และ Best Practice ขององค์กร มาตรฐานการทำงานและคู่มือปฏิบัติงาน',
-      icon: 'fa-book-open',
-      category: 'other', catLabel: 'อื่นๆ',
-      url: 'https://km.nt.co.th'
-    },
-    {
-      title: 'จัดการโครงการ',
-      desc: 'ระบบบริหารจัดการโครงการ ติดตามความคืบหน้า มอบหมายงานและกำหนดเวลา',
-      icon: 'fa-diagram-project',
-      category: 'ops', catLabel: 'ปฏิบัติการ',
-      url: 'https://pm.nt.co.th'
-    },
-    {
-      title: 'ระบบ VPN',
-      desc: 'เชื่อมต่อ VPN เพื่อเข้าถึงเครือข่ายภายในองค์กรจากภายนอกอย่างปลอดภัย',
-      icon: 'fa-shield-halved',
-      category: 'it', catLabel: 'เทคโนโลยี',
-      url: 'https://vpn.nt.co.th'
-    },
-    {
-      title: 'ระบบคลังสินค้า',
-      desc: 'จัดการสต็อกและคลังวัสดุ ตรวจสอบยอดคงเหลือและเบิกวัสดุภายในองค์กร',
-      icon: 'fa-warehouse',
-      category: 'ops', catLabel: 'ปฏิบัติการ',
-      url: 'https://inventory.nt.co.th'
-    },
-    {
-      title: 'บริหารยานพาหนะ',
-      desc: 'จองรถยนต์ราชการ ติดตามสถานะการใช้งาน และบำรุงรักษายานพาหนะขององค์กร',
-      icon: 'fa-car',
-      category: 'ops', catLabel: 'ปฏิบัติการ',
-      url: 'https://fleet.nt.co.th'
-    },
-    {
-      title: 'ระบบร้องเรียน',
-      desc: 'ช่องทางร้องเรียนและรับเรื่องร้องทุกข์ แจ้งปัญหาการทำงานหรือการบริการ',
-      icon: 'fa-comment-dots',
-      category: 'other', catLabel: 'อื่นๆ',
-      url: 'https://complaint.nt.co.th'
-    },
-    {
-      title: 'ระบบตรวจสอบภายใน',
-      desc: 'ส่งรายงานการตรวจสอบ และเข้าถึงข้อมูลด้านการบริหารความเสี่ยงขององค์กร',
-      icon: 'fa-magnifying-glass-chart',
-      category: 'finance', catLabel: 'การเงิน',
-      url: 'https://audit.nt.co.th'
     }
+
+    /* ----- ลิงก์ตัวอย่างจากเทมเพลต (ยังไม่มี URL จริง) -----
+       ถ้ามีระบบจริง ให้ใส่ URL ที่ถูกต้อง แล้วย้ายขึ้นไปไว้ในรายการด้านบน (อย่าลืมใส่ , คั่น)
+    ,{ title: 'ระบบ KPI & OKR', desc: 'กำหนดและติดตามตัวชี้วัดผลงาน', icon: 'fa-chart-line', category: 'hr', url: 'https://...' }
+    ,{ title: 'ยืม-คืนอุปกรณ์', desc: 'ระบบยืม-คืนอุปกรณ์ไอทีและอุปกรณ์สำนักงาน', icon: 'fa-laptop', category: 'it', url: 'https://...' }
+    ,{ title: 'ระบบเบิกค่าใช้จ่าย', desc: 'ยื่นเรื่องเบิกค่าใช้จ่าย เบิกเงินสดย่อย', icon: 'fa-receipt', category: 'finance', url: 'https://...' }
+    ,{ title: 'ประกาศองค์กร', desc: 'ข่าวสารและประกาศจากฝ่ายบริหาร', icon: 'fa-bullhorn', category: 'other', url: 'https://...' }
+    ,{ title: 'สมุดโทรศัพท์องค์กร', desc: 'ค้นหาเบอร์โทรภายในและอีเมลพนักงาน', icon: 'fa-address-book', category: 'other', url: 'https://...' }
+    ,{ title: 'คลังความรู้ (KM)', desc: 'คู่มือปฏิบัติงานและ Best Practice', icon: 'fa-book-open', category: 'other', url: 'https://...' }
+    ,{ title: 'ระบบ VPN', desc: 'เชื่อมต่อเครือข่ายภายในจากภายนอก', icon: 'fa-shield-halved', category: 'it', url: 'https://...' }
+    ,{ title: 'ระบบคลังสินค้า', desc: 'จัดการสต็อกและคลังวัสดุ', icon: 'fa-warehouse', category: 'ops', url: 'https://...' }
+    ,{ title: 'ระบบร้องเรียน', desc: 'ช่องทางร้องเรียนและแจ้งปัญหา', icon: 'fa-comment-dots', category: 'other', url: 'https://...' }
+    ------------------------------------------------------- */
   ];
+  links.forEach(l => { l.catLabel = CAT_LABELS[l.category] || 'อื่นๆ'; });
 
   // อ้างอิงอิลิเมนต์
   const cardsGrid = document.getElementById('cardsGrid');
@@ -1410,6 +1330,48 @@
   toast.addEventListener('click', () => {
     toast.classList.remove('show');
   });
+
+  // ===== นับจำนวนอัตโนมัติ + ซ่อนหมวดที่ไม่มีลิงก์ =====
+  document.getElementById('statLinks').textContent = links.length;
+  document.getElementById('statCats').textContent = new Set(links.map(l => l.category)).size;
+  document.getElementById('year').textContent = new Date().getFullYear();
+  categoryPills.forEach(pill => {
+    const cat = pill.dataset.category;
+    const n = cat === 'all' ? links.length : links.filter(l => l.category === cat).length;
+    pill.querySelector('.count').textContent = n;
+    if (n === 0) pill.style.display = 'none';
+  });
+
+  // ===== ลิงก์ที่กรองหมวดหมู่ (เมนูด้านบน / ท้ายเว็บ) =====
+  function setCategory(cat) {
+    const pill = document.querySelector(`.category-pill[data-category="${cat}"]`);
+    if (pill && pill.style.display !== 'none') pill.click();
+    else showToast('ยังไม่มีระบบในหมวดนี้', 'จะเพิ่มลิงก์ให้เร็ว ๆ นี้');
+  }
+  document.querySelectorAll('[data-filter]').forEach(a => {
+    a.addEventListener('click', () => setCategory(a.dataset.filter));
+  });
+
+  // ===== ลิงก์ที่ยังไม่มีปลายทาง =====
+  document.querySelectorAll('[data-soon]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      showToast(a.getAttribute('aria-label') || a.textContent.trim(), 'ส่วนนี้ยังไม่เปิดให้บริการ');
+    });
+  });
+
+  // ===== ปุ่มบนแถบเมนู =====
+  document.getElementById('btnNotify').addEventListener('click', () => {
+    showToast('การแจ้งเตือน', 'ยังไม่มีการแจ้งเตือนใหม่');
+    const dot = document.querySelector('.badge-dot'); if (dot) dot.remove();
+  });
+  document.getElementById('btnSettings').addEventListener('click', () => {
+    showToast('ตั้งค่า', 'กด / เพื่อค้นหา, Esc เพื่อล้างการค้นหา');
+  });
+  const avatar = document.getElementById('btnAvatar');
+  const avatarClick = () => showToast('บัญชีผู้ใช้', 'ระบบล็อกอินยังไม่เปิดใช้งาน');
+  avatar.addEventListener('click', avatarClick);
+  avatar.addEventListener('keydown', e => { if (e.key === 'Enter') avatarClick(); });
 
   // เรนเดอร์ครั้งแรก
   renderCards(links);
